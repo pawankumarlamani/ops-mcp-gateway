@@ -1,0 +1,12 @@
+@"
+.venv/
+.env
+*.db
+__pycache__/
+*.egg-info/
+.pytest_cache/
+"@ | Set-Content -Path .gitignore -Encoding utf8
+
+git --version
+git config --global user.name "pawankumarlamani"
+git config --global user.email "pawankumarlamani@gmail.com"
